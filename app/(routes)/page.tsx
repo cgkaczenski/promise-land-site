@@ -1,14 +1,11 @@
-import getPosts from "@/actions/get-posts";
-import getProducts from "@/actions/get-products";
+import { getPosts, getProducts } from "@/lib/content";
 import ProductList from "@/components/product-list";
 import PostList from "@/components/post-list";
 import Link from "next/link";
 
-export const revalidate = 0;
-
-const HomePage = async () => {
-  const products = await getProducts({ isFeatured: true });
-  const posts = await getPosts({ isFeatured: true });
+const HomePage = () => {
+  const products = getProducts({ isFeatured: true });
+  const posts = getPosts({ isFeatured: true });
 
   return (
     <div className="mx-auto max-w-7xl px-6 lg:px-8 pb-32">
@@ -31,8 +28,15 @@ const HomePage = async () => {
               The Promised Land Orphanage
             </h1>
             <p className="mt-8 text-pretty text-lg font-medium text-gray-500 sm:text-xl/8">
-              Help us make a difference in the lives of children in need.
+              Help us make a difference in the lives of children in need. Our
+              mission is to provide a safe Christian home for 45 children
+              helping them to grow spiritually, mentally and physically into the
+              new leaders of their communities. Educating these loved ones in
+              serving in the love of Christ, in knowing him in faith, following
+              Jesus Christ as Lord in obedience and becoming disciples for
+              Christ are our priorities.
             </p>
+
             <div className="mt-10 flex items-center justify-center gap-x-6">
               <Link
                 href="/donate"

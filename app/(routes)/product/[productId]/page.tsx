@@ -1,11 +1,16 @@
+import { notFound } from "next/navigation";
+
 import ProductList from "@/components/product-list";
 import Gallery from "@/components/gallery";
 import Info from "@/components/info";
-import getProduct from "@/actions/get-product";
-import getProducts from "@/actions/get-products";
+import { getProduct, getProducts } from "@/lib/content";
 import Container from "@/components/ui/container";
 
-export const revalidate = 0;
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return getProducts().map((product) => ({ productId: product.id }));
+}
 
 interface ProductPageProps {
   params: {
@@ -13,15 +18,15 @@ interface ProductPageProps {
   };
 }
 
-const ProductPage: React.FC<ProductPageProps> = async ({ params }) => {
-  const product = await getProduct(params.productId);
-  const suggestedProducts = await getProducts({
-    categoryId: product?.category?.id,
-  });
-
+const ProductPage: React.FC<ProductPageProps> = ({ params }) => {
+  const product = getProduct(params.productId);
   if (!product) {
-    return null;
+    notFound();
   }
+
+  const suggestedProducts = getProducts().filter(
+    (item) => item.id !== product.id
+  );
 
   return (
     <Container>

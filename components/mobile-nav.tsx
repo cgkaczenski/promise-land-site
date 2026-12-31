@@ -7,13 +7,7 @@ import { Menu } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 
-import { Category } from "@/types";
-
-interface MobileNavProps {
-  categories: Category[];
-}
-
-const MobileNav: React.FC<MobileNavProps> = ({ categories }) => {
+const MobileNav = () => {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
 

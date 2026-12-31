@@ -1,0 +1,102 @@
+[
+  {
+    "id": "b057edb8-b265-47e6-a713-f2e94fbf1ac7",
+    "name": "Orphanage Building and Grounds",
+    "description": "Our little campus will house up to 45 children from ages 3-10 years old.\nThere is a 4,500 square foot home with a girl’s wing and one for the boys .\nThe center of the home is 1,200 square feet and is the all purpose area for studying, dining and for playing. The outdoor kitchen is where the staff prepares all the meals.",
+    "date": "2025-03-01",
+    "isFeatured": false,
+    "images": [
+      "https://res.cloudinary.com/dp49p9ihi/image/upload/v1742253969/uyxqyaszee8h8i3eyqor.jpg"
+    ]
+  },
+  {
+    "id": "50c9f614-a1b4-4ca4-9b02-2b275856498b",
+    "name": "Children’s Dorm Rooms",
+    "description": "Each of the bedrooms have two bunk beds and sleep four children. Mosquito nets drape the beds at night for their protection.",
+    "date": "2025-03-02",
+    "isFeatured": false,
+    "images": [
+      "https://res.cloudinary.com/dp49p9ihi/image/upload/v1742254575/ybqrvvkkgztrnhakuwmx.jpg"
+    ]
+  },
+  {
+    "id": "85486703-b42c-4b05-8c64-8a17d6e1c0e0",
+    "name": "Healthy Diets",
+    "description": "The children are fed a healthy diet of eggs, corn, beans, meat, milk, bread, potatoes, greens and more. The food is a big part of our monthly budget, as are salaries.",
+    "date": "2025-03-03",
+    "isFeatured": false,
+    "images": [
+      "https://res.cloudinary.com/dp49p9ihi/image/upload/v1742254980/czunra9ig9mvfzz4b0wr.jpg"
+    ]
+  },
+  {
+    "id": "c0ec41fc-68da-41f8-91f3-5a7b318994a6",
+    "name": "Grand Opening!",
+    "description": "The Grand Opening was December 14th, 2024 and it was an exciting occasion, after six years of construction and fundraising. Thank you to all of you who made this possible.\nMany local members of the community were on site to celebrate the children’s move into their new home!",
+    "date": "2025-03-04",
+    "isFeatured": true,
+    "images": [
+      "https://res.cloudinary.com/dp49p9ihi/image/upload/v1742255081/q3yhxmaifg29ukyk6f5v.jpg"
+    ]
+  },
+  {
+    "id": "43de4091-4ced-441d-affd-886b2fe40e6f",
+    "name": "Celebrating the Dedication",
+    "description": "Founder, Rollin Caristianos from Hot Springs, Arkansas and Pastor, Collins Okode from Migori, Kenya , Director of The Promised Land Orphanage are having an emotional moment as the dedication plaque was being unveiled.",
+    "date": "2025-03-05",
+    "isFeatured": true,
+    "images": [
+      "https://res.cloudinary.com/dp49p9ihi/image/upload/v1742257292/tauwhtv12ikdqat5gai7.jpg"
+    ]
+  },
+  {
+    "id": "4fa49a72-4f29-46d0-8da2-23dbda0a741f",
+    "name": "Children Heading to School",
+    "description": "Our young students are pilling in the van to head for school. They are wearing their new uniforms, backpacks and shoes that were donated by you, their supporters!",
+    "date": "2025-03-06",
+    "isFeatured": false,
+    "images": [
+      "https://res.cloudinary.com/dp49p9ihi/image/upload/v1742257346/qmwq8liah9gxfxb6zzo6.jpg"
+    ]
+  },
+  {
+    "id": "b39da48f-b851-45dc-8a4a-d038500841e8",
+    "name": "Donated Handcrafted Security Gate",
+    "description": "This beautiful local handmade gate was purchased by a local Kenyan man who has helped to raise pledges from other locals. We appreciate him and all the others that have donated in the Migori area. They are so proud of this orphanage now located in their own community.",
+    "date": "2025-03-07",
+    "isFeatured": false,
+    "images": [
+      "https://res.cloudinary.com/dp49p9ihi/image/upload/v1742257403/vci9qln33bedfgj3kqeo.jpg"
+    ]
+  },
+  {
+    "id": "eb82be1d-e1d7-4ce8-be0c-ad1c00cc921f",
+    "name": "Donated Land for Crops of Corn and Beans",
+    "description": "Another local man was kind enough to donate two acres of his farmland to us for farming beans and corn . This is a huge help in providing food for the kids. This picture is of the cornfield just prior to harvesting . The corn is processed for Ugali, a corn maize that is boiled and served like mashed potatoes.",
+    "date": "2025-03-08",
+    "isFeatured": false,
+    "images": [
+      "https://res.cloudinary.com/dp49p9ihi/image/upload/v1742257452/zuzevmtj0efhor8xmupo.jpg"
+    ]
+  },
+  {
+    "id": "12d2cbc6-cb97-467f-8b29-09dc3a1bafc7",
+    "name": "Please Help",
+    "description": "Please help us keep these children happy and healthy as there are many mouths to feed and salaries to be paid. You are The Blessing!",
+    "date": "2025-03-09",
+    "isFeatured": false,
+    "images": [
+      "https://res.cloudinary.com/dp49p9ihi/image/upload/v1742257512/qkqhw7wpi0jtwxkc3hud.jpg"
+    ]
+  },
+  {
+    "id": "4234bcde-b339-48b9-a984-99b9ab1b2444",
+    "name": "Be Blessed as You Help",
+    "description": "You will be blessed as you help these children develop in their new safe home!\nThis new website has been designed to update you with new pictures and stories.\n(See the Updated Activities and Pictures section of the website).\nYou have the choice to either support a special child or you can choose to make your monthly donation to our general fund. \n",
+    "date": "2025-03-10",
+    "isFeatured": true,
+    "images": [
+      "https://res.cloudinary.com/dp49p9ihi/image/upload/v1742257582/cdgicsy4xau9eo5fk3cb.jpg"
+    ]
+  }
+]

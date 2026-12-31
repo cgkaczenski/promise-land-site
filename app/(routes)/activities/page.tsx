@@ -1,11 +1,9 @@
 import Container from "@/components/ui/container";
 import PostList from "@/components/post-list";
-import getPosts from "@/actions/get-posts";
+import { getPosts } from "@/lib/content";
 
-export const revalidate = 0;
-
-const ActivityPage: React.FC = async () => {
-  const posts = await getPosts({});
+const ActivityPage: React.FC = () => {
+  const posts = getPosts();
 
   return (
     <Container>
