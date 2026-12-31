@@ -1,6 +1,5 @@
 "use client";
 
-import axios from "axios";
 import { useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 
@@ -46,16 +45,24 @@ const Summary = ({ isPhoneNumberValid }: SummaryProps) => {
 
     try {
       setIsLoading(true);
-      const response = await axios.post(
-        `${process.env.NEXT_PUBLIC_API_URL}/checkout`,
-        {
-          productIds: items.map((item) => item.id),
-          quantities: items.map((item) => quantities[item.id] || 1),
+      const response = await fetch("/api/checkout", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          items: items.map((item) => ({
+            id: item.id,
+            quantity: quantities[item.id] || 1,
+          })),
           ...(phoneNumber ? { phone: phoneNumber } : {}),
-        }
-      );
+        }),
+      });
 
-      window.location = response.data.url;
+      if (!response.ok) {
+        throw new Error(`Checkout failed: ${response.status}`);
+      }
+
+      const { url } = await response.json();
+      window.location.assign(url);
     } catch (error) {
       toast.error("Something went wrong with checkout.");
     } finally {

@@ -77,7 +77,8 @@ const useCart = create(
       setPhoneNumber: (phone: string) => set({ phoneNumber: phone }),
     }),
     {
-      name: "cart-storage",
+      // Renamed from "cart-storage": old carts hold database ids that no longer exist
+      name: "donation-cart",
       storage: createJSONStorage(() => localStorage),
     }
   )

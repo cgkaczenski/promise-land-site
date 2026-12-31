@@ -1,12 +1,9 @@
 import Navbar from "@/components/navbar";
-import getCategories from "@/actions/get-categories";
 
-const NavbarWrapper = async () => {
-  const categories = await getCategories();
-
+const NavbarWrapper = () => {
   return (
     <nav className="relative z-10">
-      <Navbar categories={categories} />
+      <Navbar />
     </nav>
   );
 };

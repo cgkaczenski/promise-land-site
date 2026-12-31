@@ -1,0 +1,24 @@
+[
+  {
+    "id": "monthly-40",
+    "name": "$40 Monthly",
+    "description": "$40 Monthly Subscription",
+    "price": 40,
+    "stripePriceId": "price_1RnsuFJyDFRFmgBzAxQzXcYS",
+    "isFeatured": true,
+    "images": [
+      "https://res.cloudinary.com/dp49p9ihi/image/upload/v1742254980/czunra9ig9mvfzz4b0wr.jpg"
+    ]
+  },
+  {
+    "id": "monthly-100",
+    "name": "$100 Monthly",
+    "description": "$100 Monthly Subscription",
+    "price": 100,
+    "stripePriceId": "price_1RnsugJyDFRFmgBzG1zJHXGX",
+    "isFeatured": true,
+    "images": [
+      "https://res.cloudinary.com/dp49p9ihi/image/upload/v1742257346/qmwq8liah9gxfxb6zzo6.jpg"
+    ]
+  }
+]

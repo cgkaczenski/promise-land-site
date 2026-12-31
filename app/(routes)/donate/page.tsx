@@ -2,16 +2,10 @@ import Container from "@/components/ui/container";
 import ProductList from "@/components/product-list";
 import DonateList from "@/components/donate-list";
 
-import getProducts from "@/actions/get-products";
-import getCategory from "@/actions/get-category";
+import { getProducts, siteContent } from "@/lib/content";
 
-export const revalidate = 0;
-
-const DonatePage = async () => {
-  const products = await getProducts({
-    categoryId: "876c7bf0-3517-4a63-a229-0e0475917e9a",
-  });
-  const category = await getCategory("876c7bf0-3517-4a63-a229-0e0475917e9a");
+const DonatePage = () => {
+  const products = getProducts();
 
   return (
     <Container>
@@ -29,8 +23,7 @@ const DonatePage = async () => {
                 Donate Now
               </h2>
               <p className="mt-6 text-lg text-gray-500">
-                {category?.description ||
-                  "Support our cause with your generous donation."}
+                {siteContent.donateDescription}
               </p>
             </div>
 
